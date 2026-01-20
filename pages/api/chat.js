@@ -45,7 +45,7 @@ export default async function handler(req, res) {
 
         // Generate answer using OpenAI
         const completion = await openai.chat.completions.create({
-          model: "gpt-4.1-nano",
+          model: "gpt-4o-mini",
           messages: [
             {
               role: "system",
